@@ -1,6 +1,6 @@
 # Documentation for An American Swingometer
 
-[User Documentation](User Documentation)
+[User Documentation]
 
 [Technical documentation](Technical Documentation)
 
