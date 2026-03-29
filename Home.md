@@ -1,8 +1,6 @@
 # Documentation for An American Swingometer
 
-[User Documentation]
-
-[Technical documentation](Technical Documentation)
+Look to the sidebar for either the user or technical documentations.
 
 ## Sources
 
