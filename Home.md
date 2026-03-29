@@ -1,4 +1,5 @@
 # Documentation for An American Swingometer
 
-[User documentation](url)
-[Technical documentation](url)
+[User documentation](userdoc)
+
+[Technical documentation](techdoc)
