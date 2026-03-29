@@ -16,6 +16,7 @@ The left dropdown menu is to choose the race(s) that you want to model with the 
 * Presidential - models the 2028 presidential election using 2024 data
 * Senate - models the 2026 Senate elections using 2020 data (2022 for Ohio and Florida)
 * House - models the 2026 House of Representatives elections using 2024 data
+    * This doesn't use the new maps or data from Texas, California, North Carolina, Ohio, Missouri or Utah
 * Governors - models the 2026 Gubernatorial elections using 2022 data
 
 ## Choosing colour palettes
